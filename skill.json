@@ -1,0 +1,16 @@
+{
+  "name": "blog-factory",
+  "version": "1.0.1",
+  "description": "自动生成博客内容 + 上传 Supabase Storage + 写入 Supabase Database",
+  "entry": "index.js",
+  "permissions": {
+    "network": true,
+    "fs": true,
+    "env": true
+  },
+  "dependencies": [
+    "@supabase/supabase-js",
+    "openai",
+    "uuid"
+  ]
+}
